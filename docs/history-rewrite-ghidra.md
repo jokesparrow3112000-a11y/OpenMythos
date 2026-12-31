@@ -157,6 +157,13 @@ Verification is the same as §3.4.
 
 ## 5. Publish the rewrite (destructive — maintainer approval required)
 
+> **Not required for the Ghidra incident.** The `a28d356` commit that
+> prompted this runbook never reached `origin` or `upstream` — GitHub's
+> per-file push limit rejected the 486 MB blob at the gate — so there
+> is no published history on either remote that needs rewriting. The
+> commands below apply only when a mirror, a fork, or a push-with-LFS
+> workaround has already placed a bad blob on a remote you own.
+
 > **⚠ Everything below rewrites public history.** Do not run these
 > commands without explicit written approval from a repository
 > maintainer.
