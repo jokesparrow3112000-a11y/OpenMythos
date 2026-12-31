@@ -428,3 +428,54 @@ flycheck_*.el
 # network security
 /network-security.data
 
+
+# --- Block binaries and reverse-engineering tool drops ---
+# OpenMythos is a public-sources-only research project (see README and
+# CORE_GUARDRAILS.md). No third-party reverse-engineering suites, no
+# model weights, no large opaque binaries belong in-tree. If you need
+# one of these for local work, keep it outside the repo.
+
+# Archive / packaged binaries
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tar.xz
+
+# Native executables and shared libraries
+*.exe
+*.dll
+*.dylib
+*.bin
+*.msi
+*.pkg
+*.dmg
+*.iso
+
+# Model weights / serialized model artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.gguf
+*.ggml
+*.h5
+*.pb
+*.tflite
+
+# Reverse-engineering tooling drop sites
+tools/ghidra*
+tools/ida*
+tools/binja*
+tools/radare*
+tools/r2*
+tools/cutter*
+tools/jadx*
+tools/frida*
+tools/hopper*
+tools/x64dbg*
+tools/ollydbg*
