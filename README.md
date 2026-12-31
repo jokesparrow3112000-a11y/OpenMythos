@@ -435,6 +435,17 @@ If you use OpenMythos in your research or build on this work, please cite:
 
 ---
 
+## Project Guardrails
+
+OpenMythos is a *speculative, public-sources-only reconstruction*. Contributors
+and users should read [`CORE_GUARDRAILS.md`](CORE_GUARDRAILS.md) before opening
+a PR, especially the rules on scope & provenance (no reverse engineering of
+proprietary systems, no distillation of closed-source model outputs), training
+invariants (`ρ(A) < 1`, ACT halting, loop caps), large-config resource guards,
+and release conduct.
+
+---
+
 ## License
 
 MIT License — Copyright (c) 2026 Kye Gomez. See [`LICENSE`](LICENSE) for the full text.
