@@ -1,0 +1,9 @@
+# Minimal guardrail: refuse any added blob larger than 5 MiB.
+# Run `pre-commit install` once per clone to activate.
+# See docs/history-rewrite-ghidra.md for the context behind this rule.
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: check-added-large-files
+        args: ["--maxkb=5120"]
